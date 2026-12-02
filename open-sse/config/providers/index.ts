@@ -1,5 +1,6 @@
 import type { RegistryEntry } from "./shared.ts";
 import { unorouterProvider } from "./registry/unorouter/index.ts";
+import { biviaProvider } from "./registry/bivia/index.ts";
 
 import { aimlapiProvider } from "./registry/aimlapi/index.ts";
 import { byteplusProvider } from "./registry/byteplus/index.ts";
@@ -183,6 +184,7 @@ import { databricksProvider } from "./registry/databricks/index.ts";
 import { rekaProvider } from "./registry/reka/index.ts";
 import { typhoonProvider } from "./registry/typhoon/index.ts";
 import { inceptionProvider } from "./registry/inception/index.ts";
+import { biviaProvider } from "./registry/bivia/index.ts";
 import { sarvamProvider } from "./registry/sarvam/index.ts";
 import { writerProvider } from "./registry/writer/index.ts";
 import { plamoProvider } from "./registry/plamo/index.ts";
@@ -440,6 +442,7 @@ export const REGISTRY: Record<string, RegistryEntry> = {
   reka: rekaProvider,
   typhoon: typhoonProvider,
   inception: inceptionProvider,
+  bivia: biviaProvider,
   sarvam: sarvamProvider,
   writer: writerProvider,
   plamo: plamoProvider,
@@ -492,6 +495,7 @@ export const REGISTRY: Record<string, RegistryEntry> = {
   "muse-code": muse_codeProvider,
   "zylo-api": zyloApiProvider,
   unorouter: unorouterProvider,
+  bivia: biviaProvider,
   "naga-ac": naga_acProvider,
   chatanywhere: chatanywhereProvider,
   poolside: poolsideProvider,
